@@ -1,6 +1,9 @@
-console.log(count);
-var count = 10;
 console.log(count); // undefined
+var count = 10;
+console.log(count); // 10
+
+// in the above code var count is hoisted to the top of the scope
+
 
 // the declaration of this variable haas moved to the top but the assignment remains in place
 

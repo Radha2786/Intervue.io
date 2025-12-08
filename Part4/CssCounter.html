@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <style>
+        body {
+            counter-reset: section;  /* create a counter named 'section' */
+        }
+        h2::before{
+            counter-increment: section;  /* increase counter for each h2 */
+            content: "Section " counter(section)":";   /* display number */
+        }
+    </style>
+    <h2>Introduction</h2>
+    <h2>Features</h2>
+    <h2>Conclusion</h2>
+  </body>
+</html>

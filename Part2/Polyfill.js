@@ -55,3 +55,5 @@ let sum = nums.myReduce((accumulator, current, index, array)=>{
     return accumulator + current;
 },1)
 console.log(sum); // 15
+
+// -------------------------------------------2nd way of creating polyfill of reduce------------------
